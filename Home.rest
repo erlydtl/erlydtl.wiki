@@ -3,7 +3,7 @@ Introduction
 
 ErlyDTL is an Erlang implementation of the `Django Template Language`_. The erlydtl module compiles Django Template source code into Erlang bytecode. The compiled template has a ``render`` function that takes a list of variables and returns a fully rendered document.
 
-The project is stable and mostly complete. Most tags and all filters have been implemented. See [[Tags and Filters|TagsAndFilters]] for a list of supported features.
+The project is stable and mostly complete. Most tags and all filters have been implemented. See [[Tags and Filters]] for a list of supported features.
 
 Project mailing list: http://groups.google.com/group/erlydtl-users/.
 
@@ -53,7 +53,7 @@ See the [[Overview]] for complete usage.
 Tags and Filters
 ----------------
 
-See [[Tags and Filters|TagsAndFilters]] for a up-to-date list of the Django tags & filters that ErlyDTL supports.
+See [[Tags and Filters]] for a up-to-date list of the Django tags & filters that ErlyDTL supports.
 
 Other features
 --------------
