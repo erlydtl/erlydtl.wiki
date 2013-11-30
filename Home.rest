@@ -64,7 +64,7 @@ Other features
 
 - Templates accept variables as property list, dict and gb_tree and the actual values can be numbers or strings (lists or binaries).
 
-- Variables, Tags and Comments can be wrapped with HTML comments (<!--, -->) for a possibly better integration with certain HTML editors / browser previews.
+- Variables, Tags and Comments can be wrapped with HTML comments (``<!--``, ``-->``) for a possibly better integration with certain HTML editors / browser previews.
 
 - Templates need not live on the local file system; you can write your own "reader" function, e.g. to read templates from network storage such as Amazon S3.
 
