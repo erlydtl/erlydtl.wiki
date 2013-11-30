@@ -1,4 +1,3 @@
-
 ----
 
 WIP NOTICE - Coder at work here...
@@ -8,14 +7,14 @@ WIP NOTICE - Coder at work here...
 Introduction
 ============
 
-ErlyDTL is an Erlang implementation of the Django Template Language. The erlydtl module compiles Django Template source code into Erlang bytecode. The compiled template has a "render" function that takes a list of variables and returns a fully rendered document.
+ErlyDTL is an Erlang implementation of the Django Template Language. The erlydtl module compiles Django Template source code into Erlang bytecode. The compiled template has a ``render`` function that takes a list of variables and returns a fully rendered document.
 
-The project is stable and mostly complete. Most but not all Django tags and filters have been implemented. See TagsAndFilters for a list of supported features.
+The project is stable and mostly complete. Most tags and all filters have been implemented. See [[Tags and Filters|TagsAndFilters]] for a list of supported features.
 
-Project mailing list: http://groups.google.com/group/erlydtl-users/
+Project mailing list: http://groups.google.com/group/erlydtl-users/.
 
-Basic example illustrating the syntax:
---------------------------------------
+Basic example illustrating the syntax
+-------------------------------------
 
 An ErlyDTL template is a text file (e.g.: a HTML or CSS file) containing variables to control the runtime template content, tags to control the runtime template logic and comments, which get filtered out.
 
@@ -55,37 +54,41 @@ Result::
 ErlyDTL reference
 -----------------
 
-See the Overview for complete usage.
+See the [[Overview]] for complete usage.
 
 Tags and Filters
 ----------------
 
-See TagsAndFilters for a list of the Django tags that ErlyDTL supports.
+See [[Tags and Filters|TagsAndFilters]] for a up-to-date list of the Django tags & filters that ErlyDTL supports.
 
 Other features
 --------------
 
-Variables can optionally be pre-set at template compilation, which is useful for stuff which doesn't change often. These variables get pre-rendered as much as possible at compilation time for maximum performance.
+- Variables can optionally be pre-set at template compilation, which is useful for stuff which doesn't change often. These variables get pre-rendered as much as possible at compilation time for maximum performance.
 
-Optional recompilation: skip if compiled template exists already and template source checksum has not changed.
+- Optional recompilation: skip unnecessary compile if a compiled template exists already and the template source checksum has not changed.
 
-Templates accept variables as property list, dict, gb_tree or parameterized modules and the actual values can be numbers or strings (lists or binaries)
+- Templates accept variables as property list, dict and gb_tree and the actual values can be numbers or strings (lists or binaries).
 
-Variables, Tags and Comments can be wrapped with HTML comments (<!--, -->) for a possibly better integration with certain HTML editors / browser previews
+- Variables, Tags and Comments can be wrapped with HTML comments (<!--, -->) for a possibly better integration with certain HTML editors / browser previews.
 
-Templates need not live on the local file system; you can write your own "reader" function, e.g. to read templates from network storage such as Amazon S3.
+- Templates need not live on the local file system; you can write your own "reader" function, e.g. to read templates from network storage such as Amazon S3.
 
 Requirements
 ------------
 
-Erlang R12B-2
+Erlang R12B-2. (old information, needs confirmation).
 
 ToDo
 ----
 
-implement all tags and filters defined in original Django
-allow funs as compile / render options for:
+Old todo-list. Check the erlydtl issues_ for up-to-date info.
 
-- variables
-- output writer callback
-- source reading function
+- Implement all tags and filters defined in original Django.
+- allow funs as compile / render options for:
+
+  - variables
+  - output writer callback
+  - source reading function
+
+.. _issues: https://github.com/erlydtl/erlydtl/issues
