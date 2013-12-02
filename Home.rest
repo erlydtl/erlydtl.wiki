@@ -68,10 +68,12 @@ Other features
 
 - Templates need not live on the local file system; you can write your own "reader" function, e.g. to read templates from network storage such as Amazon S3.
 
-Requirements
-------------
+Requirements |Build Status|_
+----------------------------
 
-Erlang R12B-2. (old information, needs confirmation).
+Erlang R14B04 or newer.
+
+Check list of tested OTP releases at `Travis CI`_.
 
 ToDo
 ----
@@ -87,3 +89,6 @@ Old todo-list. Check the erlydtl issues_ for up-to-date info.
 
 .. _Django Template Language: https://docs.djangoproject.com/en/1.6/topics/templates/
 .. _issues: https://github.com/erlydtl/erlydtl/issues
+.. _Travis CI: https://travis-ci.org/erlydtl/erlydtl
+.. |Build Status| image:: https://travis-ci.org/erlydtl/erlydtl.png?branch=master
+.. _Build Status: https://travis-ci.org/erlydtl/erlydtl
