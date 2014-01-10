@@ -8,7 +8,7 @@ ErlyDTL 0.7 and later implements the following `Django tags`_:
 - comment
 - cycle (but only in loop context)
 - extends
-- filter (new in 0.7)
+- filter (added in 0.7)
 - firstof
 - for
   - loops over a list or tuple
@@ -19,7 +19,7 @@ ErlyDTL 0.7 and later implements the following `Django tags`_:
 - include
 - now
 - spaceless (added in 0.7)
-- ssi (new in 0.7)
+- ssi (added in 0.7)
 - templatetag (added in 0.7)
 - trans
 - widthratio (added in 0.7)
