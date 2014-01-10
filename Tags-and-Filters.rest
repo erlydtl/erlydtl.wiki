@@ -18,12 +18,13 @@ ErlyDTL 0.7 and later implements the following `Django tags`_:
 - ifnotequal
 - include
 - now
-- spaceless (new in 0.7)
+- spaceless (added in 0.7)
 - ssi (new in 0.7)
-- templatetag (new in 0.7)
+- templatetag (added in 0.7)
 - trans
-- widthratio (new in 0.7)
-- with (new in 0.7)
+- widthratio (added in 0.7)
+- with (added in 0.7)
+    Note: since dtl 1.3, the syntax has been updated to `{% with var=expr ... %}`.
 
 In addition, you can use the tag tag to include a template with a list of arguments. ErlyDTL ships with one such custom tag called `flashvideo`.
 
