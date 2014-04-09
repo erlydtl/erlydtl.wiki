@@ -71,21 +71,15 @@ Other features
 Requirements |Build Status|_
 ----------------------------
 
-Erlang R14B04 or newer.
+Erlang R15B02 or newer (aiming for R15B flat, but currently there's a test failing for R15B and R15B01).
 
-Check list of tested OTP releases at `Travis CI`_.
+Check up-to-date status for each supported release on `Travis CI`_.
 
 ToDo
 ----
 
-Old todo-list. Check the erlydtl issues_ for up-to-date info.
+Check the erlydtl issues_ for up-to-date info.
 
-- Implement all tags and filters defined in original Django.
-- allow funs as compile / render options for:
-
-  - variables
-  - output writer callback
-  - source reading function
 
 .. _Django Template Language: https://docs.djangoproject.com/en/1.6/topics/templates/
 .. _issues: https://github.com/erlydtl/erlydtl/issues
