@@ -71,7 +71,7 @@ Other features
 Requirements |Build Status|_
 ----------------------------
 
-Erlang R15B02 or newer (aiming for R15B flat, but currently there's a test failing for R15B and R15B01).
+Erlang R15B02 or newer (except R16B03, syntax tools is broken in that version).
 
 Check up-to-date status for each supported release on `Travis CI`_.
 
