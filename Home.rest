@@ -5,7 +5,13 @@ ErlyDTL is an Erlang implementation of the `Django Template Language`_. The erly
 
 The project is stable and mostly complete. Most tags and all filters have been implemented. See [[Tags and Filters]] for a list of supported features.
 
-Project mailing list: http://groups.google.com/group/erlydtl-users/.
+
+Support
+-------
+
+* Project mailing list: http://groups.google.com/group/erlydtl-users/.
+* IRC room `#erlydtl` on freenode.
+
 
 Basic example illustrating the syntax
 -------------------------------------
