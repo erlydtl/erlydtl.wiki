@@ -1,3 +1,9 @@
+NOTICE
+======
+
+  **Be aware** that this page is out-of-date with recent changes in ErlyDTL..
+
+
 Template compilation
 ====================
 
