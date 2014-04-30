@@ -1,8 +1,9 @@
 NOTICE
 ======
 
-  **Be aware** that this page is out-of-date with recent changes in ErlyDTL..
+  **Be aware** that this page is out-of-date with recent changes in ErlyDTL. Please refer to the `README`_ for up-to-date documentation.
 
+.. _README: https://github.com/erlydtl/erlydtl/blob/master/README.markdown
 
 Template compilation
 ====================
