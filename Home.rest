@@ -87,7 +87,7 @@ ToDo
 Check the erlydtl issues_ for up-to-date info.
 
 
-.. _Django Template Language: https://docs.djangoproject.com/en/1.6/topics/templates/
+.. _Django Template Language: https://django.readthedocs.org/en/1.6.x/ref/templates/builtins.html
 .. _issues: https://github.com/erlydtl/erlydtl/issues
 .. _Travis CI: https://travis-ci.org/erlydtl/erlydtl
 .. |Build Status| image:: https://travis-ci.org/erlydtl/erlydtl.png?branch=master
