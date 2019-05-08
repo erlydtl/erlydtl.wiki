@@ -35,5 +35,5 @@ Filters
 
 ErlyDTL 0.7 and later implement 100% of Django filters. See the `Django filter documentation`_.
 
-.. _Django tags: https://docs.djangoproject.com/en/1.6/ref/templates/builtins/#built-in-tag-reference
-.. _Django filter documentation: https://docs.djangoproject.com/en/1.6/ref/templates/builtins/#built-in-filter-reference
+.. _Django tags: https://docs.djangoproject.com/en/1.7/ref/templates/builtins/#built-in-tag-reference
+.. _Django filter documentation: https://docs.djangoproject.com/en/1.7/ref/templates/builtins/#built-in-filter-reference
