@@ -28,7 +28,8 @@ ErlyDTL 0.7 and later implements the following `Django tags`_:
 		  <div class="media-content">
 		    <div class="content">
 		      <p>
-			<strong>{{ full_name }} </strong> <small> {{ username }} </small> <small> {{ duration }} </small>
+			<strong>{{ full_name }} </strong> <small> {{ username }} </small> 
+                        <small> {{ duration }} </small>
 			<br> {{ user_status }}
 		      </p>
 		    </div>
