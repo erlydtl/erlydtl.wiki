@@ -13,10 +13,36 @@ ErlyDTL 0.7 and later implements the following `Django tags`_:
 - for
   - loops over a list or tuple
   - also resolves nested, dot-separated variable attributes
+    
+   ```html
+    {% for o in some_list %}
+	    <div class="tile">
+	      
+	      <div class="tile is-parent is-vertical">
+		<article class="tile is-child notification">
+		  <div class="media-left">
+		    <figure class="image is-64x64">
+		      <img src="/assets/user.png" alt="Image">
+		    </figure>
+		  </div>
+		  <div class="media-content">
+		    <div class="content">
+		      <p>
+			<strong>{{ full_name }} </strong> <small> {{ username }} </small> <small> {{ duration }} </small>
+			<br> {{ user_status }}
+		      </p>
+		    </div>
+		  </div>
+		</article>
+	      </div>
+	      
+	    </div>
+   {% endfor %}
+   ```
 - if - The {% if %} tag evaluates a variable, and if that variable is “true”, the content of that block is displayed.
 
   ```html
-     {% error %}
+     {% if error %}
          <p class="is-danger">  {{ error_message }} </p>
      {% endif %}
   ```
