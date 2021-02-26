@@ -13,7 +13,14 @@ ErlyDTL 0.7 and later implements the following `Django tags`_:
 - for
   - loops over a list or tuple
   - also resolves nested, dot-separated variable attributes
-- if
+- if - The {% if %} tag evaluates a variable, and if that variable is “true”, the content of that block is displayed.
+
+  ```html
+     {% error %}
+         <p class="is-danger">  {{ error_message }} </p>
+     {% endif %}
+  ```
+
 - ifequal
 - ifnotequal
 - include
